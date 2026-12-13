@@ -49,7 +49,6 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
 
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
-      {/* Animated Background Grid */}
       <div className="absolute inset-0 chart-pattern opacity-20">
         <motion.div
           className="absolute inset-0"
@@ -65,7 +64,6 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
         />
       </div>
 
-      {/* Animated Gradient Overlay */}
       <motion.div
         className="absolute inset-0 bg-gradient-to-br from-gold/5 via-transparent to-neon-blue/5"
         animate={{
@@ -78,7 +76,6 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
         }}
       />
 
-      {/* Floating Orbs with Different Timings */}
       <motion.div
         className="absolute top-1/4 left-10 w-64 h-64 bg-gold/20 rounded-full blur-3xl"
         animate={{
@@ -123,7 +120,6 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
         }}
       />
 
-      {/* Floating Particles */}
       {mounted && [...Array(15)].map((_, i) => (
         <motion.div
           key={i}
@@ -152,7 +148,6 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
           initial="hidden"
           animate="visible"
         >
-          {/* Badge */}
           <motion.div variants={itemVariants} className="inline-block mb-4">
             <motion.div
               onClick={onOpenAuthModal}
@@ -170,7 +165,6 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
             </motion.div>
           </motion.div>
 
-          {/* Main Headline - Staggered Animation */}
           <motion.h1 className="text-5xl md:text-7xl lg:text-8xl font-bold leading-tight">
             <motion.span
               variants={itemVariants}
@@ -197,7 +191,6 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
             </motion.span>
           </motion.h1>
 
-          {/* WhatsApp Promo Image */}
           <motion.div variants={itemVariants} className="flex justify-center">
             <motion.a
               href="https://wa.me/message/Y3ZL64ODLGL3F1"
@@ -219,7 +212,6 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
             </motion.a>
           </motion.div>
 
-          {/* Subtitle */}
           <motion.p
             variants={itemVariants}
             className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto leading-relaxed"
@@ -229,7 +221,6 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
             powerful indicator assistance. Trade with clarity. Execute with confidence. Build consistency.
           </motion.p>
 
-          {/* CTA Buttons with Advanced Hover Effects */}
           <motion.div
             variants={itemVariants}
             className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-8"
@@ -329,7 +320,6 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
             </motion.div>
           </motion.div>
 
-          {/* Stats Cards with Counter Animation */}
           <motion.div
             variants={itemVariants}
             className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-16 max-w-4xl mx-auto"
@@ -403,7 +393,6 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
         </motion.div>
       </div>
 
-      {/* Scroll Indicator */}
       <motion.div
         className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
         animate={{ y: [0, 10, 0] }}
