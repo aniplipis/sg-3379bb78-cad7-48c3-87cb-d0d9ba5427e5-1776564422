@@ -5,6 +5,7 @@ import { TrendingUp, Users, Sparkles } from "lucide-react";
 import { motion, Variants } from "framer-motion";
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void }) {
   const [counters, setCounters] = useState({ years: 0, students: 0, success: 0 });
@@ -195,6 +196,28 @@ export function HeroSection({ onOpenAuthModal }: { onOpenAuthModal?: () => void 
               Futures Trading Academy
             </motion.span>
           </motion.h1>
+
+          {/* WhatsApp Promo Image */}
+          <motion.div variants={itemVariants} className="flex justify-center">
+            <motion.a
+              href="https://wa.me/message/Y3ZL64ODLGL3F1"
+              target="_blank"
+              rel="noopener noreferrer"
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.98 }}
+              transition={{ type: "spring", stiffness: 300, damping: 20 }}
+              className="block rounded-2xl overflow-hidden border border-gold/30 shadow-lg max-w-sm w-full"
+            >
+              <Image
+                src="/Max_Saham_FCPO_WhatsApp.png"
+                alt="Join MaxSaham FCPO WhatsApp Community"
+                width={600}
+                height={600}
+                className="w-full h-auto"
+                priority
+              />
+            </motion.a>
+          </motion.div>
 
           {/* Subtitle */}
           <motion.p
